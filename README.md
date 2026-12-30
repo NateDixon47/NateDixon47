@@ -18,6 +18,7 @@ Legs is an independently designed, fabricated, and developed 6-DoF bipedal robot
 <p align="center">
   <img src="https://raw.githubusercontent.com/NateDixon47/Legs/main/docs/media/walking.gif" width="600">
 </p>
+
 - QP-based whole-body control
 - Capture-point footstep planning
 - Task-space trajectory generation
