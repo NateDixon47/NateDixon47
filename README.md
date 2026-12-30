@@ -6,9 +6,8 @@
 
 I am a multidisciplinary robotics engineer with an M.S. in Robotics Engineering and bachelor's degrees in Mechanical Engineering and Robotics Engineering from Worcester Polytechnic Institute.
 
-My technical interests include robot dynamics, optimization-based control, reinforcement learning, and autonomous systems, with a particular focus on legged robotics.
+My technical interests include robot dynamics, optimization-based control, reinforcement learning, and autonomous systems, with a particular focus on legged robotics and humanoid.
 
-I currently work on autonomous underwater vehicles at General Dynamics Mission Systems, contributing to software engineering, system integration, and experimental validation.
 
 ## Featured Project
 
@@ -41,6 +40,7 @@ An independently designed and developed 6-DoF bipedal robot exploring model-base
 ## Technical Interests
 
 - Legged Robotics
+- Robotic Manipulation
 - Optimal Control and Model Predictive Control
 - Whole-Body Control
 - Reinforcement Learning
