@@ -13,7 +13,7 @@ My technical interests include robot dynamics, optimization-based control, reinf
 
 ### [Legs — Custom Bipedal Robot](https://github.com/NateDixon47/Legs)
 
-An independently designed and developed 6-DoF bipedal robot exploring model-based and learning-based approaches to locomotion.
+Legs is an independently designed, fabricated, and developed 6-DoF bipedal robot focused on exploring model-based and learning-based approaches to legged locomotion. The project encompasses the complete robotic system, from mechanical design and actuator integration to robot dynamics, motion planning, state estimation, and real-time control.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/NateDixon47/Legs/main/docs/media/walking.gif" width="600">
@@ -25,7 +25,7 @@ An independently designed and developed 6-DoF bipedal robot exploring model-base
 - Mechanical design and actuator integration
 - Physical hardware testing and system identification
 
-**Technologies:** C++, Python, ROS 2, MuJoCo, Isaac Lab, Eigen, OSQP
+The model-based control framework combines capture-point footstep planning, task-space trajectory generation, and optimization-based whole-body control to achieve dynamic locomotion. In parallel, reinforcement learning is explored as an alternative approach to locomotion control. Development focuses on bridging simulation and physical hardware through experimental validation, actuator system identification, and progressive hardware deployment.
 
 [View Project →](https://github.com/NateDixon47/Legs)
 
