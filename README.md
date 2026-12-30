@@ -4,9 +4,9 @@
 
 **Robotics Engineer | Controls, Dynamics & Autonomous Systems**
 
-I am a multidisciplinary robotics engineer with an M.S. in Robotics Engineering and bachelor's degrees in Mechanical Engineering and Robotics Engineering from Worcester Polytechnic Institute.
+I am a multidisciplinary robotics engineer with an M.S. in Robotics Engineering and bachelor's degrees in Mechanical Engineering and Robotics Engineering.
 
-My technical interests include robot dynamics, optimization-based control, reinforcement learning, and autonomous systems, with a particular focus on legged robotics and humanoid.
+My technical interests include robot dynamics, optimization-based control, reinforcement learning, and autonomous systems, with a particular focus on legged and humanoid robotics.
 
 
 ## Featured Project
@@ -15,8 +15,9 @@ My technical interests include robot dynamics, optimization-based control, reinf
 
 An independently designed and developed 6-DoF bipedal robot exploring model-based and learning-based approaches to locomotion.
 
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/NateDixon47/Legs/main/docs/media/walking.gif](https://raw.githubusercontent.com/NateDixon47/Legs/main/docs/media/walking.gif)" width="600"> \</p>
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/NateDixon47/Legs/main/docs/media/walking.gif" width="600">
+</p>
 - QP-based whole-body control
 - Capture-point footstep planning
 - Task-space trajectory generation
